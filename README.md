@@ -6,7 +6,6 @@ I'm currently working on the Nero's Pizza — CI/CD & IaC, a Production-style AW
 
 ## Certifications
 - AWS Certified Machine Learning Engineer - Associate
-- HashiCorp Certified: Terraform Associate
 
 ## `$ whoami`
 
